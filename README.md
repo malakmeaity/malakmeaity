@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Malak 👋
 
-<!--
-**malakmeaity/malakmeaity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate (B.Sc., AASTMT, 2026, Cybersecurity major) with an
+Excellent with Honors grade (GPA 3.50/4.00), based in Alexandria, Egypt.
+I'm looking for an **entry-level IT support / systems & networking role**.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Networking:** TCP/IP, Cisco Packet Tracer, Wireshark, Nmap
+- **Systems:** Linux (Kali), Windows, virtual machine labs (VirtualBox)
+- **Scripting & programming:** Python, Bash, C/C++, Java, JavaScript, SQL
+- **Security basics:** Splunk, Snort, RBAC, least privilege, audit logging
+- **Tools:** Git/GitHub, Figma, Oracle ERP (training exposure)
+
+## Selected projects
+
+| Project | What it shows |
+|---|---|
+| [Week1-Kali-Lab-Setup](https://github.com/malakmeaity/Week1-Kali-Lab-Setup) | VirtualBox and Kali Linux lab setup |
+| [xv6-operating-systems-security](https://github.com/malakmeaity/xv6-operating-systems-security) | OS internals in C: user authentication, file permissions, syscall audit log |
+| [cybersecurity-week2-footprinting-scanning](https://github.com/malakmeaity/cybersecurity-week2-footprinting-scanning) | Network discovery with Nmap and clear technical reporting |
+| [Proof-to-Vote](https://github.com/malakmeaity/Proof-to-Vote) | Graduation project: blockchain e-voting system |
+
+## Certifications & training
+
+- Cybersecurity Foundation, Palo Alto Networks Academy (2026)
+- Fortinet Certified Fundamentals: Threat Landscape 3.0 and Getting Started in Cybersecurity 3.0 (2025)
+- AI, Cybersecurity & Communication, University of Salamanca (2025)
+- Oracle Project Systems Trainee, Ascon (2024)
+
+## Practical labs
+
+TryHackMe (Splunk, Forensics, Vulnversity) · PortSwigger (SQLi & XSS) · Root-Me
+
+## Contact
+
+📧 meatymalak05@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/malakmeaity)
